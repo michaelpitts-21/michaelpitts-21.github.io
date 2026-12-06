@@ -189,7 +189,7 @@ I used historical climate data from NOAA's National Centers for Environmental In
 
 ### Annual Temperature Trends at Other Stations in the Region
 
-<img src="img/newman_climate.png" width="600">
+<img src="img/newnan_climate.png" width="600">
 
 <img src="img/atl_climate.png" width="600">
 

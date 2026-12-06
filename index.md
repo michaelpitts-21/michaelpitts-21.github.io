@@ -173,7 +173,7 @@ Peachtree City, Georgia, and more specifically Atlanta Regional Airport-Falcon F
 
 Through previous analysis, it appears the introduction of a reservoir (Lake Mcintosh) immediately to the north and west of Falcon Field may be influencing readings at the station. At the time of Lake Mcintosh reaching full pool in 2013, average temperatures jumped over one degree Celsius and have stayed within that range post-2013. Winds in this region of the country typcially come ou tof teh west and northwest, which should lead to air tmerperutes being moderated to the east and southerat of the laek, which is where the climate station is located
 
-<img src="img/ptc_temp_trend.png" width="600">
+<img src="img/ptc_temp_trend.png" width="400">
 
 **Figure 1. Average annual temperature at Falcon Field.**
 
@@ -185,21 +185,33 @@ Peachtree City is my hometown, and finding this strange trend and jump in averag
 
 ### Data and Methods
 
-I used historical climate data from NOAA's National Centers for Environmental Information (NCEI) through the Climate Data Online (CDO) portal. Monthly average temperature observations were grouped by year to calculate annual average temperature. A linear regression was then used to estimate the long-term trend in annual temperature. In additaon to this, I wanted to investigate the trend in hgih and low temperauters. 
+I used historical climate data from NOAA's National Centers for Environmental Information (NCEI) through the Climate Data Online (CDO) portal. Monthly average temperature observations were grouped by year to calculate annual average temperature. A linear regression was then used to estimate the long-term trend in annual temperature. In additaon to this, I wanted to investigate the trend in hgih and low temperauters. Daily high and low tempeures were taken and then averaged into yearly averaged hgih and low temperatures. 
 
 ### Annual Temperature Trends at Other Stations in the Region
 
 <img src="img/newnan_climate.png" width="400">
 
+**Figure 2. Average annual temperature in Newnan.**
+
 <img src="img/atl_climate.png" width="600">
+
+**Figure 3. Average annual temperature at Hartsfield Jackson.**
 
 <img src="img/carrollton_climate.png" width="400">
 
+**Figure 4. Average annual temperature in Carrollton.**
+
 <img src="img/athens_climate.png" width="400">
+
+**Figure 5. Average annual temperature in Athens.**
 
 ### High and Low Temperature Trends at Falcon Field
 
 <img src="img/ptc_high.png" width="400">
 
+**Figure 6. Average annual high temperature at Falcon Field.**
+
 <img src="img/ptc_low.png" width="400">
+
+**Figure 7. Average annual low temperature at Falcon Field.**
 

@@ -167,8 +167,26 @@ Williams, A. Park, et al. "The 2016 Southeastern US Drought: An Extreme Departur
 
 ## Temperature Trends in North-Central Georgia and the Impact of a Reservoir Near a Climate Station
 
-### Overview 
+### Background 
 
 Peachtree City, Georgia, and more specifically Atlanta Regional Airport-Falcon Field, is home to one of the few longer term climate stations in the broader North-Central Georgia region. This station is partically important because it is the official climate station at the regional National Weather Service Office, which is located at Falcon Field.
 
-Through previous analysis, it appears the introduction of a resriovr (Lake Mcintosh) immeditely to the north and west of Falcon Feild may be influenign readings at the station. At the time of th eresriovr raching full pool, 
+Through previous analysis, it appears the introduction of a reservoir (Lake Mcintosh) immediately to the north and west of Falcon Field may be influencing readings at the station. At the time of Lake Mcintosh reaching full pool in 2013, average temperatures jumped over one degree Celsius and have stayed within that range post-2013. Winds in this region of the country typcially come ou tof teh west and northwest, which should lead to air tmerperutes being moderated to the east and southerat of the laek, which is where the climate station is located
+
+<img src="img/ptc_temp_trend.png" width="600">
+
+**Figure 1. Average annual temperature at Falcon Field.**
+
+As seen in the figure above, there is a steep warming trend of around 0.057 Celcius each year. However, there appears to be a cooler cluster of average temperauters pre-2013 and a warmer cluster post-2013. This indicates potetnatly for an extetnatl environmelta facotr impacting tempeture readings, which coincides perfectly with Lake Mcintosh reaching full pool. 
+
+### Motivation
+
+Peachtree City is my hometown, and finding this strange trend and jump in average temperature made me want to investigate further. Additionally, I have always loved weather and cliamte and establishing what is really occuring in this region tmerpeure wise is something I am extemely intersertd in. The fact taht this station is also such an important cliamte station also adds to the equation in terms of impoatace, as this climate station is a baseline and finding any aised in it is importnat for understadnign local impacts of climate change. 
+
+### Data and Methods
+
+I used historical climate data from NOAA's National Centers for Environmental Information (NCEI) through the Climate Data Online (CDO) portal. Monthly average temperature observations were grouped by year to calculate annual average temperature. A linear regression was then used to estimate the long-term trend in annual temperature. In additaon to this, I wanted to investigate the trend in hgih and low temperauters. 
+
+### Annual Temperature Trends at Other Stations in the Region
+
+

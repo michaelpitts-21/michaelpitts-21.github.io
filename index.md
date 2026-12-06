@@ -162,3 +162,13 @@ Li, Yang, et al. "Widespread Spring Phenology Effects on Drought Recovery of Nor
 Van Kampen, Ruth, et al. "Drought Timing and Species Growth Phenology Determine Intra-Annual Recovery of Tree Height and Diameter Growth." AoB Plants, vol. 14, no. 3, 18 Mar. 2022, article plac012. https://doi.org/10.1093/aobpla/plac012.
 
 Williams, A. Park, et al. "The 2016 Southeastern US Drought: An Extreme Departure from Centennial Wetting and Cooling." Journal of Geophysical Research: Atmospheres, vol. 122, no. 20, 27 Oct. 2017, pp. 10888-905. https://doi.org/10.1002/2017JD027523.
+
+
+
+## Temperature Trends in North-Central Georgia and the Impact of a Reservoir Near a Climate Station
+
+### Overview 
+
+Peachtree City, Georgia, and more specifically Atlanta Regional Airport-Falcon Field, is home to one of the few longer term climate stations in the broader North-Central Georgia region. This station is partically important because it is the official climate station at the regional National Weather Service Office, which is located at Falcon Field.
+
+Through previous analysis, it appears the introduction of a resriovr (Lake Mcintosh) immeditely to the north and west of Falcon Feild may be influenign readings at the station. At the time of th eresriovr raching full pool, 

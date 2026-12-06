@@ -189,4 +189,17 @@ I used historical climate data from NOAA's National Centers for Environmental In
 
 ### Annual Temperature Trends at Other Stations in the Region
 
+<img src="img/newman_climate.png" width="600">
+
+<img src="img/atl_climate.png" width="600">
+
+<img src="img/carrollton_climate.png" width="600">
+
+<img src="img/athens_climate.png" width="600">
+
+### High and Low Temperature Trends at Falcon Field
+
+<img src="img/ptc_high.png" width="600">
+
+<img src="img/ptc_low.png" width="600">
 

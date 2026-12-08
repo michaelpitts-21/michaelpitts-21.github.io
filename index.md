@@ -191,27 +191,51 @@ I used historical climate data from NOAA's National Centers for Environmental In
 
 <img src="img/newnan_climate.png" width="400">
 
-**Figure 2. Average annual temperature in Newnan.**
+**Figure 2. Average annual temperature in Newnan. Increasing at 0.0052 C / Year.**
 
 <img src="img/atl_climate.png" width="600">
 
-**Figure 3. Average annual temperature at Hartsfield Jackson.**
+**Figure 3. Average annual temperature at Hartsfield Jackson. Increasing at 0.072 C / Year.**
 
 <img src="img/carrollton_climate.png" width="400">
 
-**Figure 4. Average annual temperature in Carrollton.**
+**Figure 4. Average annual temperature in Carrollton. Increasing at 0.029 C / Year.**
 
 <img src="img/athens_climate.png" width="400">
 
-**Figure 5. Average annual temperature in Athens.**
+**Figure 5. Average annual temperature in Athens. Increasing at 0.021 C / Year.**
 
 ### High and Low Temperature Trends at Falcon Field
 
 <img src="img/ptc_high.png" width="400">
 
-**Figure 6. Average annual high temperature at Falcon Field.**
+**Figure 6. Average annual high temperature at Falcon Field. Increasing at 0.055 C / Year.**
 
 <img src="img/ptc_low.png" width="400">
 
-**Figure 7. Average annual low temperature at Falcon Field.**
+**Figure 7. Average annual low temperature at Falcon Field. Increasing at 0.072 C / Year.**
+
+### Results 
+
+After looking at four more cliamte sations in the immediete region, it is clear that temperutres are increasing acorss the area. However, these four cliamte sations in additoanl to the peachtreee City-Falcon Field station paint a not so simple picutre. Three stations, Newnan, Carrollton, and Athens, show a warming trend but one of much less signifcance as compated to Hartsfield-Jackson or Peachtree City.
+
+Hartsfield-Jackson it he bustiest ariport in the world in one of the largest metropisis in the Untied States, adn is heavily inflcuenced by the urban heat island effect. The surrroundign area and airpir thave grown signnicantly ove the last several decades whcih has likely exasbated the heating trend. INSERT QUOTE HERE. It is hgihly likel ythis sation is exhibiting a warming trend that is above the regional baseline. 
+
+The Falcon Field-Peachtree City station is far more similar to the Carrolloton, Newnan, and Athens stations. The area aorund Falcons Field has changed mininmally in the last couple of decades, and is flanked by wide sewaths of forest to the immediete west. All four of these are located in smaller cities that have minmal urban heat isladn effect. However, the Peachtree City station exbits a wramring trend of twice the rate of the Carrollton and Athens stations. As shown in figure 6 and figure 7, the Peachtree City Station average hgihs are warming at a signncant rate, and the lows at an even higher rate. 
+
+### Interpretation
+
+Considering the geogphical similariies to the three stations that the Peachtree City station has, the warming trend it is showing is highly unlikely without some external envirmnela factor. Avearge temperutes rise around 2013, righ twhen Lake Mcintosh hits full pool. Prevailing iwnds form the west adn northwest likely advect milder air to the station, epscially durignthe cooler monhts. QUOTE EURO STUDY. This study lines up well with the tmepreurter change seen in Peachtree City. As seen in figure 6, high temperautes avearged around 23.1 C prior to 2013 and roughly 23.8 C post-2013. Average low temrepurtes were around 9.8 C prior to 2013, and around 11.1 C post-2013. While these increases to not align exaclty with what the study found, what is considetn is that in the studnt low tmerpeurtes warmed by roughly double as comped to high temperateures, which is exaclty what occured at this station. There is a high likielyhho dhat Lake Mcintosh is impacting the readings at the Peachtree City station, and to a reatlviely significant degree. 
+
+During this research, one thing that surpsied me is coooler clusters pre-2013 and wrmer clusters post-2013 are present at both the Carrollton and Hartsfield-Jackson stations. I assuemd these clusters wer eonly evident at the Preachtree city satiton, so seeing them at other stations is extermly surprising. Hartsfield-Jackson's clusters liely can be exlpained by th eunderban heat island, furhter evolepmnets, and ever increasign air traffic. However, the Carrollton station is a ocmepltely differnt story and that sudden jump in temperature after 2013 there is intresting. Considering theat the Newnan and Athens satiosn do not have these clusters, it could mean that the Carrollton staiton also had an enivronetmal facotr change around 2013 as well. It is very odd that these clusters are visible though, and it would nbe owrht investintation more stations within the broadeer region to see if they also see a spike in temperuters around 2013. 
+
+## References
+
+Jacobs, Adrie F G et al. “Diurnal temperature fluctuations in an artificial small shallow water body.” International journal of biometeorology vol. 52,4 (2008): 271-80. doi:10.1007/s00484-007-0121-8 
+
+Lakunin, Maksim, et al. “Impact of a Large Artificial Lake on Regional Climate: A Typical Meteorological Year Meso-NH Simulation Results.” International Journal of Climatology, vol. 41, no. 12, 2021, pp. 5507–5522. https://doi.org/10.1002/joc.7299. 
+
+National Centers for Environmental Information. Climate Data Online. National Oceanic and Atmospheric Administration, https://www.ncei.noaa.gov/cdo-web/. Accessed 1 Dec. 2026. 
+
+
 

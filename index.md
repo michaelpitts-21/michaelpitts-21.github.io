@@ -167,25 +167,25 @@ Williams, A. Park, et al. "The 2016 Southeastern US Drought: An Extreme Departur
 
 ## Temperature Trends in North-Central Georgia and the Impact of a Reservoir Near a Climate Station
 
-### Background 
+### Introduction and Background 
 
-Peachtree City, Georgia, and more specifically Atlanta Regional Airport-Falcon Field, is home to one of the few longer term climate stations in the broader North-Central Georgia region. This station is partically important because it is the official climate station at the regional National Weather Service Office, which is located at Falcon Field.
+Peachtree City, Georgia, and more specifically Atlanta Regional Airport-Falcon Field, is home to one of the few long term climate stations in the broader North-Central Georgia region. This station is particularly important because it is the official climate station at the regional National Weather Service Office, which is located at Falcon Field.
 
-Through previous analysis, it appears the introduction of a reservoir (Lake Mcintosh) immediately to the north and west of Falcon Field may be influencing readings at the station. At the time of Lake Mcintosh reaching full pool in 2013, average temperatures jumped over one degree Celsius and have stayed within that range post-2013. Winds in this region of the country typcially come ou tof teh west and northwest, which should lead to air tmerperutes being moderated to the east and southerat of the laek, which is where the climate station is located
+Through previous analysis, it appears the introduction of a reservoir (Lake Mcintosh) immediately to the north and west of Falcon Field may be influencing readings at the station. At the time of Lake McIntosh reaching full pool in 2013, average temperatures jumped over one degree Celsius and have stayed within that range post-2013. Winds in this region of the country typically come out of the west and northwest, which should lead to air temperatures being moderated to the east and southeast of the lake, which is where the climate station is located. Fall et al. (2011) notes that "the causes of biases are station relocations, changes in instrumentation, changes in observation practices, and evolution of the environment surrounding the station such as land use/cover change. Changes induce artificial trends or discontinuities in long-term temperature time series and can result in erroneous characterization of climate variability. Even if stations are initially placed at pristine locations, the surrounding region can develop over decades and alter the footprint of these measurements." Station bias is not an uncommon thing, but can fly under the radar and this station is certainly worth looking into. This study investigates whether the 2013 filling of Lake McIntosh caused a localized warming bias at Falcon Field relative to surrounding North-Central Georgia stations.
 
 <img src="img/ptc_temp_trend.png" width="400">
 
 **Figure 1. Average annual temperature at Falcon Field.**
 
-As seen in the figure above, there is a steep warming trend of around 0.057 Celcius each year. However, there appears to be a cooler cluster of average temperauters pre-2013 and a warmer cluster post-2013. This indicates potetnatly for an extetnatl environmelta facotr impacting tempeture readings, which coincides perfectly with Lake Mcintosh reaching full pool. 
+As seen in figure 1, there is a steep warming trend of around 0.057 Celsius each year. However, there appears to be a cooler cluster of average temperatures pre-2013 and a warmer cluster post-2013. This indicates potential for an external environmental factor impacting temperature readings, which coincides perfectly with Lake McIntosh reaching full pool. 
 
 ### Motivation
 
-Peachtree City is my hometown, and finding this strange trend and jump in average temperature made me want to investigate further. Additionally, I have always loved weather and cliamte and establishing what is really occuring in this region tmerpeure wise is something I am extemely intersertd in. The fact taht this station is also such an important cliamte station also adds to the equation in terms of impoatace, as this climate station is a baseline and finding any aised in it is importnat for understadnign local impacts of climate change. 
+Peachtree City is my hometown, and finding this strange trend and jump in average temperature made me want to investigate further. Additionally, I have always loved weather and climate and establishing what is really occurring in this region temperature wise is something I am extremely interested in. The fact that this station is also such an important climate station also adds to the equation in terms of importance, as this climate station is a baseline and finding any bias is important for understanding local impacts of climate change. 
 
 ### Data and Methods
 
-I used historical climate data from NOAA's National Centers for Environmental Information (NCEI) through the Climate Data Online (CDO) portal. Monthly average temperature observations were grouped by year to calculate annual average temperature. A linear regression was then used to estimate the long-term trend in annual temperature. In additaon to this, I wanted to investigate the trend in hgih and low temperauters. Daily high and low tempeures were taken and then averaged into yearly averaged hgih and low temperatures. 
+I used historical climate data from NOAA's National Centers for Environmental Information (NCEI) through the Climate Data Online (CDO) portal. From 1995-2026, daily average temperature (TAVG) was taken and then averaged over the course of a year to provide an average yearly temperature for all years in the range. A linear regression was then used to estimate the long-term trend in annual temperature. In addition to this, I wanted to investigate the trend in high and low temperatures. Daily high and low temperatures were taken and then averaged into yearly averaged high and low temperatures. 
 
 ### Annual Temperature Trends at Other Stations in the Region
 
@@ -193,9 +193,9 @@ I used historical climate data from NOAA's National Centers for Environmental In
 
 **Figure 2. Average annual temperature in Newnan. Increasing at 0.0052 C / Year.**
 
-<img src="img/atl_climate.png" width="600">
+<img src="img/atl_climate.png" width="400">
 
-**Figure 3. Average annual temperature at Hartsfield Jackson. Increasing at 0.072 C / Year.**
+**Figure 3. Average annual temperature at Hartsfield-Jackson. Increasing at 0.072 C / Year.**
 
 <img src="img/carrollton_climate.png" width="400">
 
@@ -217,19 +217,22 @@ I used historical climate data from NOAA's National Centers for Environmental In
 
 ### Results 
 
-After looking at four more cliamte sations in the immediete region, it is clear that temperutres are increasing acorss the area. However, these four cliamte sations in additoanl to the peachtreee City-Falcon Field station paint a not so simple picutre. Three stations, Newnan, Carrollton, and Athens, show a warming trend but one of much less signifcance as compated to Hartsfield-Jackson or Peachtree City.
+After looking at four more climate stations in the immediate region, it is clear that temperatures are increasing across the area. However, these four climate stations in addition to the Peachtree City-Falcon Field station paint a not so simple picture. Three stations, Newnan, Carrollton, and Athens, show a warming trend but one of much less significance as compared to Hartsfield-Jackson or Peachtree City.
 
-Hartsfield-Jackson it he bustiest ariport in the world in one of the largest metropisis in the Untied States, adn is heavily inflcuenced by the urban heat island effect. The surrroundign area and airpir thave grown signnicantly ove the last several decades whcih has likely exasbated the heating trend. INSERT QUOTE HERE. It is hgihly likel ythis sation is exhibiting a warming trend that is above the regional baseline. 
+Hartsfield-Jackson is the busiest airport in the world in one of the largest metropolises in the United States, and is heavily influenced by the urban heat island effect. The surrounding area and airport have grown significantly over the last several decades which has likely exacerbated the heating trend. Zhou and Shepherd (2010) observe that Atlanta is heavily impacted by the urban heat island effect as one of the nation's fastest growing urban areas, recording a climatological mean UHI magnitude of 1.31 C between Atlanta and suburban Athens (and higher relative to rural areas) over the 1984–2007 period, indicating a warming trend exceeding the regional baseline. It is highly likely this station is exhibiting a warming trend that is above the regional baseline. 
 
-The Falcon Field-Peachtree City station is far more similar to the Carrolloton, Newnan, and Athens stations. The area aorund Falcons Field has changed mininmally in the last couple of decades, and is flanked by wide sewaths of forest to the immediete west. All four of these are located in smaller cities that have minmal urban heat isladn effect. However, the Peachtree City station exbits a wramring trend of twice the rate of the Carrollton and Athens stations. As shown in figure 6 and figure 7, the Peachtree City Station average hgihs are warming at a signncant rate, and the lows at an even higher rate. 
+The Falcon Field-Peachtree City station is far more similar to the Carrolloton, Newnan, and Athens stations. The area around Falcon Field has changed minimally in the last couple of decades, and is flanked by wide swaths of forest to the immediate west. All four of these are located in smaller cities that have minimal urban heat island effect. However, the Peachtree City station exhibits a warming trend of twice the rate of the Carrollton and Athens stations. As shown in figure 6 and figure 7, the Peachtree City Station average highs are warming at a significant rate, and the lows at an even higher rate. This aligns with the hypothesis that Lake McIntosh is moderating temperatures at the Peachtree City station. When air temperatures drop in fall and winter, the surface water cools, becomes denser, and sinks. Turnover continuously brings warmer deep water up to the surface (Jacobs et al.). Lakes are constant heat sinks especially in the fall and winter, in addition to being warmer than overnight temperatures the vast majority of the time, which aligns with low temperatures increasing at a greater rate than high temperatures. 
 
 ### Interpretation
 
-Considering the geogphical similariies to the three stations that the Peachtree City station has, the warming trend it is showing is highly unlikely without some external envirmnela factor. Avearge temperutes rise around 2013, righ twhen Lake Mcintosh hits full pool. Prevailing iwnds form the west adn northwest likely advect milder air to the station, epscially durignthe cooler monhts. QUOTE EURO STUDY. This study lines up well with the tmepreurter change seen in Peachtree City. As seen in figure 6, high temperautes avearged around 23.1 C prior to 2013 and roughly 23.8 C post-2013. Average low temrepurtes were around 9.8 C prior to 2013, and around 11.1 C post-2013. While these increases to not align exaclty with what the study found, what is considetn is that in the studnt low tmerpeurtes warmed by roughly double as comped to high temperateures, which is exaclty what occured at this station. There is a high likielyhho dhat Lake Mcintosh is impacting the readings at the Peachtree City station, and to a reatlviely significant degree. 
+Considering the geographical similarities to the three stations that the Peachtree City station has, the warming trend it is showing is highly unlikely without some external environmental factor. Average temperatures rise around 2013, right when Lake Mcintosh hits full pool. Prevailing winds from the west and northwest likely advect milder air to the station, especially during the cooler months. A study done in Europe suggests by lakes daily highs reduce by 0.3-0.6 C, while nighttime lows rise by 0.5-1 C, with extremes of up to 10 C warmer on some nights as compared to without the lake (Iakunin et al.). This study lines up well with the temperature change seen in Peachtree City. As seen in figure 6, high temperatures averaged around 23.1 C prior to 2013 and roughly 23.8 C post-2013. Average low temperatures were around 9.8 C prior to 2013, and around 11.1 C post-2013. While these increases do not align exactly with what the study found, in the study low temperatures warmed by roughly double as compared to high temperatures, which is exactly what occurred at this station. There is a high likelihood that Lake McIntosh is impacting the readings at the Peachtree City station, and to a relatively significant degree. 
 
-During this research, one thing that surpsied me is coooler clusters pre-2013 and wrmer clusters post-2013 are present at both the Carrollton and Hartsfield-Jackson stations. I assuemd these clusters wer eonly evident at the Preachtree city satiton, so seeing them at other stations is extermly surprising. Hartsfield-Jackson's clusters liely can be exlpained by th eunderban heat island, furhter evolepmnets, and ever increasign air traffic. However, the Carrollton station is a ocmepltely differnt story and that sudden jump in temperature after 2013 there is intresting. Considering theat the Newnan and Athens satiosn do not have these clusters, it could mean that the Carrollton staiton also had an enivronetmal facotr change around 2013 as well. It is very odd that these clusters are visible though, and it would nbe owrht investintation more stations within the broadeer region to see if they also see a spike in temperuters around 2013. 
+During this research, one thing that surprised me is that cooler clusters pre-2013 and warmer clusters post-2013 are present at both the Carrollton and Hartsfield-Jackson stations. I assumed these clusters were only evident at the Preachtree city station, so seeing them at other stations is extremely surprising. Hartsfield-Jackson's clusters likely can be explained by the urban heat island, further development, and ever increasing air traffic. However, the Carrollton station is a completely different story and that sudden jump in temperature after 2013 there is interesting. Considering that the Newnan and Athens stations do not have these clusters, it could mean that the Carrollton station also had an environmental factor change around 2013 as well. It is very odd that these clusters are visible though, and it would be worth investigating more stations within the broader region to see if they also see a spike in temperatures around 2013. 
+
 
 ## References
+
+Fall, Souleymane, et al. "Analysis of the Impacts of Station Exposure on the U.S. Historical Climatology Network Temperatures and Temperature Trends." Journal of Geophysical Research: Atmospheres, vol. 116, no. D14, 2011, D14120, https://doi.org/10.1029/2010JD015146.
 
 Jacobs, Adrie F G et al. “Diurnal temperature fluctuations in an artificial small shallow water body.” International journal of biometeorology vol. 52,4 (2008): 271-80. doi:10.1007/s00484-007-0121-8 
 
@@ -237,5 +240,4 @@ Lakunin, Maksim, et al. “Impact of a Large Artificial Lake on Regional Climate
 
 National Centers for Environmental Information. Climate Data Online. National Oceanic and Atmospheric Administration, https://www.ncei.noaa.gov/cdo-web/. Accessed 1 Dec. 2026. 
 
-
-
+Zhou, Yan, and J. Marshall Shepherd. "Atlanta's Urban Heat Island under Extreme Heat Conditions and Potential Mitigation Strategies." Natural Hazards, vol. 52, no. 3, 2010, pp. 639–668. SpringerLink, doi.org.
